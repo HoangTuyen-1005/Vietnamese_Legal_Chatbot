@@ -1,5 +1,8 @@
 /venv
 
+/data
+/vectorstores
+
 /data_pipeline/data/backup
 /data_pipeline/data/cleaned
 # /data_pipeline/data/indexes
